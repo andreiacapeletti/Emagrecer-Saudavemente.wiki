@@ -1,4 +1,4 @@
-Site Oficial:	http://blogmamiferas.com.br/<br/> 
+Site Oficial:	http://blogmamiferas.com.br/lift-x-oficial/<br/> 
 Facebook: https://www.facebook.com/Andreia-Capeletii-Emagre%C3%A7a-tranquilo-155824614958296/
 Google Plus: [LINK](LINK)<br/>
 Youtube:[https://plus.google.com/collection/UEkYCE](https://www.youtube.com/watch?v=ag8uJIKjGZk&)<br/> 
