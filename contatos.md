@@ -5,7 +5,6 @@ Youtube:[https://plus.google.com/collection/UEkYCE](https://www.youtube.com/watc
 Vimeo: 	[https://vimeo.com/219443790](https://vimeo.com/219443790)<br/>
 Tumblr: [https://www.tumblr.com/blog/andriacapeletti](https://www.tumblr.com/blog/andriacapeletti)<br/>
 Flickr: [https://www.flickr.com/photos/149346312@N06/34136393664/in/dateposted-public/](https://www.flickr.com/photos/149346312@N06/34136393664/in/dateposted-public/)<br/>
-Github: 
-Instagram: 
-About.me: 
-Twitter: [link](link)
+Instagram: [https://www.instagram.com/capelettiandreia/?hl=pt-br](https://www.instagram.com/capelettiandreia/?hl=pt-br)<br/>
+About.me: [https://about.me/capeletti](https://about.me/capeletti)<br/>
+Twitter: [https://twitter.com/capelet_andreia](https://twitter.com/capelet_andreia)<br/>
